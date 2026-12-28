@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dndhub",
+  "version": "0.1.0",
+  "description": "D&D 5e character sheets, notes and live play in DnD Hub.",
+  "author": {
+    "name": "Dmitrii Kurkaev"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "DnD Hub",
+        "shortDescription": "D&D characters and live play",
+        "longDescription": "Read, create and edit your D&D 5e characters, track live play, add notes and manage your own spells. Connect your own DnD Hub account through OAuth. Server: https://dndhub.app. Sheet changes have version history; live play and own spells do not. The server must be online to use its tools.",
+        "developerName": "Dmitrii Kurkaev",
+        "category": "Entertainment",
+        "capabilities": [],
+        "defaultPrompt": "Покажи список моих персонажей в DnD Hub.",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      }
+    }
+  }
+}

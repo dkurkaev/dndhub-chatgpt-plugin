@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "dndhub": {
+      "type": "streamable-http",
+      "url": "https://dndhub.app/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": {
+              "mode": "dcr"
+            },
+            "authorizationUrl": "https://dndhub.app/oauth/authorize",
+            "tokenUrl": "https://dndhub.app/oauth/token",
+            "registrationUrl": "https://dndhub.app/oauth/register",
+            "defaultScopes": [
+              "characters"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
